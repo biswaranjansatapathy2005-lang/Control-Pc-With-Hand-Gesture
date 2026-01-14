@@ -1,0 +1,8 @@
+opencv-python
+mediapipe
+pyautogui
+numpy
+PyQt6
+pyqtdarktheme
+qimage2ndarray
+screeninfo
